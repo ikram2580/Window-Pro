@@ -1,0 +1,165 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;600;700;800&family=Outfit:wght@500;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-ai-cyan: #00f0ff;
+  --color-ai-blue: #3b82f6;
+  --color-neon-green: #10b981;
+  --color-neon-red: #f43f5e;
+  --color-dark-bg: #05080f;
+  --color-dark-surface: #0b111e;
+}
+
+body {
+  background-color: var(--color-dark-bg);
+  color: #f8fafc;
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display);
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+::-webkit-scrollbar {
+  width: 4px;
+  height: 4px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #1e293b;
+  border-radius: 9999px;
+}
+
+/* AI Cyber Terminal Real Frame */
+.ai-frame {
+  position: relative;
+  background: linear-gradient(165deg, #0f172a 0%, #090e1a 55%, #05080f 100%);
+  border: 1px solid rgba(0, 240, 255, 0.32);
+  box-shadow:
+    0 0 0 1px rgba(255, 255, 255, 0.04) inset,
+    0 1px 0 rgba(0, 240, 255, 0.22) inset,
+    0 24px 56px rgba(0, 0, 0, 0.85),
+    0 0 38px rgba(0, 240, 255, 0.12);
+}
+
+.ai-panel {
+  background: linear-gradient(180deg, #0d1424 0%, #090e1a 100%);
+  border: 1px solid rgba(56, 189, 248, 0.14);
+  box-shadow: 0 1px 0 rgba(255, 255, 255, 0.04) inset;
+}
+
+.animate-scan {
+  position: absolute;
+  left: 0;
+  animation: scan 1.7s infinite linear;
+}
+
+@keyframes scan {
+  0% {
+    top: 0;
+    opacity: 0.15;
+  }
+  50% {
+    opacity: 0.95;
+  }
+  100% {
+    top: 100%;
+    opacity: 0.15;
+  }
+}
+
+@keyframes aiWave {
+  0%,
+  100% {
+    transform: scaleY(0.35);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scaleY(1);
+    opacity: 1;
+  }
+}
+
+.ai-bar {
+  transform-origin: bottom;
+  animation: aiWave 1.1s ease-in-out infinite;
+}
+
+@keyframes jackpotShine {
+  0%,
+  100% {
+    text-shadow: 0 0 14px rgba(255, 215, 0, 0.8), 0 0 32px rgba(245, 158, 11, 0.45);
+    transform: scale(1);
+  }
+  50% {
+    text-shadow: 0 0 26px rgba(255, 225, 90, 1), 0 0 50px rgba(245, 158, 11, 0.7);
+    transform: scale(1.04);
+  }
+}
+
+.jackpot-gold {
+  background: linear-gradient(180deg, #fff5b8 0%, #ffd700 45%, #d97706 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: jackpotShine 1.5s ease-in-out infinite;
+}
+
+/* Glossy 3D WinGo Number Spheres */
+.wingo-ball {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  font-family: var(--font-mono);
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
+  color: #ffffff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.65);
+  box-shadow:
+    inset 0 3px 6px rgba(255, 255, 255, 0.42),
+    inset 0 -4px 8px rgba(0, 0, 0, 0.45),
+    0 6px 14px rgba(0, 0, 0, 0.45);
+}
+
+.wingo-ball-red {
+  background: radial-gradient(circle at 32% 24%, #fda4af 0%, #f43f5e 42%, #be123c 85%, #881337 100%);
+  border: 1px solid rgba(253, 164, 175, 0.55);
+}
+
+.wingo-ball-green {
+  background: radial-gradient(circle at 32% 24%, #6ee7b7 0%, #10b981 42%, #047857 85%, #064e3b 100%);
+  border: 1px solid rgba(110, 231, 183, 0.55);
+}
+
+.wingo-ball-red-violet {
+  background: linear-gradient(135deg, #e11d48 48%, #7c3aed 52%);
+  border: 1px solid rgba(216, 180, 254, 0.65);
+}
+
+.wingo-ball-green-violet {
+  background: linear-gradient(135deg, #059669 48%, #7c3aed 52%);
+  border: 1px solid rgba(216, 180, 254, 0.65);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-scan,
+  .ai-bar,
+  .jackpot-gold {
+    animation: none;
+  }
+}

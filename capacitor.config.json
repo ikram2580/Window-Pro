@@ -1,0 +1,12 @@
+{
+  "appId": "com.neoxclub.aisignalpro",
+  "appName": "AI Signal Pro",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#05080F",
+    "allowMixedContent": true
+  }
+}
