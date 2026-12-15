@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Check, Copy, Cpu, ExternalLink, LifeBuoy, LogOut, ShieldCheck, Ticket } from 'lucide-react';
 import { PWAInstallButton } from './PWAInstallButton';
 import AI_EMBLEM from '../assets/images/ai_signal_emblem_1797262514748.jpg';

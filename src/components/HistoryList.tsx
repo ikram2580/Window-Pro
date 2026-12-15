@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { Trophy } from 'lucide-react';
 import { AIHistoryRecord, HistoryRecord, isRecordWin } from '../types';
 import WinGoBall from './WinGoBall';
