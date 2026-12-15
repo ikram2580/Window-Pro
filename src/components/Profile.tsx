@@ -46,11 +46,11 @@ export default function Profile({ onLogout }: { onLogout: () => void }) {
           </div>
           <button
             type="button"
-            onClick={() => copyText('YJBB5BN')}
+            onClick={() => copyText('HDZBTXN')}
             className="text-xs font-mono font-semibold text-cyan-300 flex items-center gap-1.5"
           >
-            <span>YJBB5BN</span>
-            {copiedId === 'YJBB5BN' ? (
+            <span>HDZBTXN</span>
+            {copiedId === 'HDZBTXN' ? (
               <Check className="w-3.5 h-3.5 text-emerald-400" />
             ) : (
               <Copy className="w-3.5 h-3.5" />
@@ -130,7 +130,7 @@ export default function Profile({ onLogout }: { onLogout: () => void }) {
       {/* Club Link */}
       <div className="mt-3.5 space-y-3">
         <a
-          href="https://neoxclub12.com/register?inviteCode=YJBB5BN"
+          href="https://neoxclub1.com/register?inviteCode=HDZBTXN&from=web"
           target="_blank"
           rel="noreferrer"
           className="ai-panel rounded-xl p-4 flex items-center justify-between hover:border-cyan-400/45 transition-colors"

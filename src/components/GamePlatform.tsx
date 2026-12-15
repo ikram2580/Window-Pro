@@ -1,7 +1,7 @@
 import React, { useState } from 'react';
 import { ExternalLink, RotateCcw, Search } from 'lucide-react';
 
-const CLUB_URL = 'https://neoxclub12.com/register?inviteCode=YJBB5BN';
+const CLUB_URL = 'https://neoxclub1.com/register?inviteCode=HDZBTXN&from=web';
 
 export default function GamePlatform() {
   const [browserUrl, setBrowserUrl] = useState(CLUB_URL);
